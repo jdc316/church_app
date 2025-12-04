@@ -81,6 +81,8 @@ The web version of this app is deployed to Azure Static Web Apps using Terraform
    ```
    Use this token in your CI/CD pipeline (GitHub Actions) to deploy the app code.
 
+   > **Note:** Deployments are triggered only when changes are merged into the `main` branch.
+
 ## Features (Planned)
 - Church-based Auth (Planning Center)
 - Group Chats
